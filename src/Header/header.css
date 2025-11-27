@@ -1,0 +1,32 @@
+.header-container {
+  display: flex;
+  position: relative;
+  top: 0px;
+  margin: 20px;
+  justify-content: space-between;
+}
+.header-search {
+  width: 298.75px;
+  height: 100%;
+  padding: 8px 8px 8px 13px;
+  border: none;
+  border-radius: 3px;
+  color: #c4c4c4;
+  flex-grow: 1;
+}
+.header-search:focus {
+  outline: none;
+}
+.header-search-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid grey;
+  gap: 0px;
+  width: 298.75px;
+}
+.search-icon {
+  color: #c4c4c4;
+  height: 17.5px;
+  flex-shrink: 0;
+  padding-left: 15px;
+}

@@ -1,0 +1,6 @@
+.board {
+  display: flex;
+  position: relative;
+  gap: 15px;
+  margin: 20px;
+}

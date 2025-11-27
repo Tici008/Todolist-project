@@ -1,0 +1,83 @@
+.card-container {
+  background-color: white;
+  margin: 0px 15px 15px 15px;
+  height: auto;
+  width: 268.75;
+  border-radius: 5px;
+  padding: 10px 10px 10px 10px;
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 15px;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  margin-bottom: 10px;
+}
+.card-note {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 350;
+  font-size: 14px;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  margin-bottom: 10px;
+}
+.card-tag {
+  background-color: #0013fe;
+  color: white;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  padding: 5px 15px;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 15px;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  margin-bottom: 15px;
+}
+.card-divider {
+  height: 1px;
+  background-color: #e6ecf0;
+}
+.card-footer {
+  display: flex;
+  padding: 10px 50px 0px;
+  justify-content: space-between;
+  align-items: center;
+}
+.card-attach {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+.card-attach span {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-size: 15px;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  padding-bottom: 6px;
+}
+.card-date {
+  display: flex;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-size: 15px;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  gap: 5px;
+}
+.card-date span {
+  padding-top: 1.5px;
+}

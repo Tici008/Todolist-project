@@ -1,0 +1,8 @@
+.column-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #e6ecf0;
+  width: 298.75px;
+  height: auto;
+  border-radius: 5px;
+}
